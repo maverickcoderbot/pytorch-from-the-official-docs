@@ -1,0 +1,13 @@
+# Settings for the whole project. Change them here, not in the code.
+[train]
+data_dir = "data/clothes"
+epochs = 8
+batch_size = 128
+lr = 0.001
+amp = true          # mixed precision (Part 15)
+seed = 1729
+device = "cuda"
+
+[predict]
+model_path = "artifacts/clothes.pt2"
+top_k = 3
